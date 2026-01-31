@@ -1,0 +1,27 @@
+{
+  "name": "thesis-defend-admin",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "tamagui": "^1.100.0",
+    "@tamagui/config": "^1.100.0",
+    "@tamagui/lucide-icons": "^1.100.0",
+    "@tamagui/core": "^1.100.0",
+    "@tamagui/animations-react-native": "^1.100.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.0.0"
+  }
+}
